@@ -1,0 +1,15 @@
+{
+  "device": "nomada-01",
+  "file": "latest.csv.enc",
+  "source": "nomada-01_enriched_outside_weather.csv",
+  "version": "1.1.0",
+  "model": "Nómada",
+  "updated_at": "2026-12-06T10:00:08-06:00",
+  "plain_size_bytes": 974924,
+  "encrypted_size_bytes": 974944,
+  "cipher": "aes-256-cbc",
+  "kdf": "pbkdf2",
+  "hash": "sha256",
+  "iterations": 200000,
+  "format": "openssl-salted"
+}
