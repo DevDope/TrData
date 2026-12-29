@@ -1,0 +1,15 @@
+{
+  "device": "base-01",
+  "file": "latest.csv.enc",
+  "source": "base-01_enriched_outside_weather.csv",
+  "version": "1.0.0",
+  "model": "Base",
+  "updated_at": "2026-12-29T16:49:26-06:00",
+  "plain_size_bytes": 1717911,
+  "encrypted_size_bytes": 1717936,
+  "cipher": "aes-256-cbc",
+  "kdf": "pbkdf2",
+  "hash": "sha256",
+  "iterations": 200000,
+  "format": "openssl-salted"
+}
